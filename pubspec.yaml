@@ -1,0 +1,74 @@
+name: effective_mobile_task
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  flutter_cache_manager: ^3.4.1
+  get_it: ^8.2.0
+  shared_preferences: ^2.5.3
+  flutter_bloc: ^9.1.1
+  auto_route: ^7.8.3
+  bloc: ^9.0.0
+  flutter_svg: ^2.2.1
+  json_annotation: ^4.9.0
+  freezed_annotation: ^2.4.1
+  http: ^1.2.0
+  cached_network_image: ^3.4.1
+  connectivity_plus: ^7.0.0
+  logger: ^2.6.2
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.6
+  freezed: ^2.4.2
+  auto_route_generator: ^7.3.1
+  json_serializable: ^6.7.4
+  flutter_native_splash: ^2.3.2
+
+  flutter_lints: ^6.0.0
+
+
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/rick_morty_logo.png"
+  min_sdk_android: 21
+
+
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icon/rick_morty_logo.png
+    - assets/images/
+
+
